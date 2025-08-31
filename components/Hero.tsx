@@ -60,9 +60,7 @@ export default function Hero() {
         <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-dynamic-orange/8 to-dynamic-soft-yellow/5 dark:from-luxury-gold/5 dark:to-luxury-gold/10 rounded-full blur-3xl"></div>
         <div className="absolute bottom-0 left-0 w-80 h-80 bg-gradient-to-tr from-dynamic-steel-grey/10 to-dynamic-orange/6 dark:from-luxury-gold/8 dark:to-luxury-champagne/5 rounded-full blur-3xl"></div>
         
-        {/* Enhanced Lines */}
-        <div className="absolute top-1/3 left-0 w-full h-0.5 bg-gradient-to-r from-transparent via-dynamic-orange/30 dark:via-luxury-gold/30 to-transparent"></div>
-        <div className="absolute bottom-1/3 left-0 w-full h-0.5 bg-gradient-to-r from-transparent via-dynamic-steel-grey/20 dark:via-luxury-gold/20 to-transparent"></div>
+
       </div>
 
       <div className="container-responsive relative z-10">
