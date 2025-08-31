@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply text-dynamic-slate bg-dynamic-off-white dark:text-luxury-white dark:bg-luxury-black transition-colors duration-300;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold leading-tight tracking-tight dark:font-serif dark:font-medium dark:leading-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-dynamic-orange to-dynamic-orange-light text-white dark:from-luxury-gold dark:to-luxury-gold-light dark:text-luxury-black font-bold dark:font-semibold py-4 px-8 rounded-lg dark:rounded-none transition-all duration-300 transform hover:animate-lift shadow-lg hover:shadow-dynamic-orange/30 dark:hover:shadow-luxury-gold/20 hover:animate-glow;
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent border-2 border-dynamic-orange dark:border-luxury-gold text-dynamic-orange dark:text-luxury-gold font-bold dark:font-semibold py-4 px-8 rounded-lg dark:rounded-none transition-all duration-300 transform hover:animate-lift hover:bg-dynamic-orange dark:hover:bg-luxury-gold hover:text-white dark:hover:text-luxury-black shadow-sm hover:shadow-lg;
+  }
+  
+  .card-theme {
+    @apply bg-white dark:bg-gradient-to-br dark:from-luxury-black-light dark:to-luxury-black shadow-md dark:shadow-2xl hover:shadow-xl dark:hover:shadow-luxury-gold/20 transition-all duration-300 transform hover:animate-lift border border-dynamic-steel-grey/20 dark:border-luxury-gold/20 hover:border-dynamic-orange/30 dark:hover:border-luxury-gold/50 rounded-xl dark:rounded-none;
+  }
+  
+  .gradient-bg {
+    @apply bg-gradient-to-br from-dynamic-off-white via-white to-dynamic-off-white dark:from-luxury-black dark:via-luxury-black-light dark:to-luxury-black;
+  }
+  
+  .section-padding {
+    @apply py-20 md:py-32;
+  }
+  
+  .container-responsive {
+    @apply max-w-7xl mx-auto px-6 sm:px-8 lg:px-12;
+  }
+  
+  .theme-border {
+    @apply border border-dynamic-steel-grey/30 dark:border-luxury-gold/30 hover:border-dynamic-orange/50 dark:hover:border-luxury-gold/60 transition-all duration-300;
+  }
+  
+  .energy-card {
+    @apply bg-white dark:bg-gradient-to-br dark:from-luxury-black-light dark:to-luxury-black shadow-sm dark:shadow-2xl hover:shadow-xl dark:hover:shadow-luxury-gold/20 transition-all duration-300 transform hover:-translate-y-3 border border-dynamic-steel-grey/10 dark:border-luxury-gold/20 hover:border-dynamic-orange/20 dark:hover:border-luxury-gold/50 rounded-none;
+  }
+
+  .nav-scrolled {
+    @apply bg-white/95 dark:bg-luxury-black/95 backdrop-blur-md shadow-lg dark:shadow-2xl border-b border-dynamic-orange/20 dark:border-luxury-gold/20;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-dynamic-orange to-dynamic-orange-light dark:from-luxury-gold dark:to-luxury-gold-light bg-clip-text text-transparent;
+  }
+  
+  .animate-fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+  }
+  
+  .animate-float {
+    animation: float 8s ease-in-out infinite;
+  }
+  
+  .theme-glow {
+    box-shadow: 0 0 20px rgba(255, 107, 53, 0.4);
+  }
+  
+  .dark .theme-glow {
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+  }
+  
+  .theme-text-shadow {
+    text-shadow: 0 2px 4px rgba(31, 41, 51, 0.3);
+  }
+  
+  .dark .theme-text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  
+  .theme-accent {
+    color: #FFD580;
+  }
+  
+  .dark .theme-accent {
+    color: #D4AF37;
+  }
+  
+  .slate-bg {
+    background: linear-gradient(135deg, #1F2933 0%, #334155 100%);
+  }
+  
+  .dark .slate-bg {
+    background: linear-gradient(135deg, #0C0C0C 0%, #1A1A1A 100%);
+  }
+  
+  .snap-interaction {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .snap-interaction:hover {
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+} 
